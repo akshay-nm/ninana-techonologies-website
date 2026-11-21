@@ -22,7 +22,7 @@ const PALETTES = {
     point: { intensity: 0.5, color: '#fb923c' },
   },
   light: {
-    fog: '#f8fafc',
+    fog: '#fcfbf8',
     ground: '#cbd5e1',
     slab: '#94a3b8',
     body: '#e2e8f0',

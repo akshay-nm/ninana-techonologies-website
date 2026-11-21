@@ -103,6 +103,11 @@ module.exports = {
   			sm: 'calc(var(--radius) - 4px)'
   		},
   		colors: {
+  			// warm off-white for light mode; raise is for cards and menus
+  			paper: {
+  				DEFAULT: '#f7f5f0',
+  				raise: '#fcfbf8'
+  			},
   			ink: {
   				DEFAULT: '#05080f',
   				soft: '#0a101d',

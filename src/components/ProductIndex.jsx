@@ -104,7 +104,7 @@ export default function ProductIndex() {
                   href={product.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`group block h-full scroll-mt-24 overflow-hidden rounded-3xl border border-slate-900/10 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-white/5 dark:bg-ink-soft dark:shadow-none ${accent.border}`}
+                  className={`group block h-full scroll-mt-24 overflow-hidden rounded-3xl border border-slate-900/10 bg-paper-raise shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-white/5 dark:bg-ink-soft dark:shadow-none ${accent.border}`}
                 >
                   <div className="relative aspect-[16/11]">
                     <Scene className="absolute inset-0" />

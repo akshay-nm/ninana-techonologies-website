@@ -23,9 +23,7 @@ export default function Manifesto() {
             {STATEMENT.map((word, index) => (
               <motion.span
                 key={word}
-                className={`inline-block ${
-                  index < STATEMENT.length - 1 ? 'mr-[0.24em]' : ''
-                } ${index === 0 ? 'text-cyan-600 dark:text-cyan-400' : ''}`}
+                className={`inline-block ${index === 0 ? 'text-cyan-600 dark:text-cyan-400' : ''}`}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.6 }}
@@ -37,7 +35,7 @@ export default function Manifesto() {
               >
                 {word}
               </motion.span>
-            ))}
+            )).flatMap((span, i) => (i ? [' ', span] : [span]))}
           </h2>
 
           <motion.p

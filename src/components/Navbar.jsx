@@ -41,6 +41,7 @@ const PRODUCTS = [
 ]
 
 const LINKS = [
+  { name: 'Services', href: '/services' },
   { name: 'Company', id: 'company' },
   { name: 'Careers', id: 'careers' },
   { name: 'Contact', id: 'contact' },
@@ -77,11 +78,11 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  const scrollToSection = (sectionId) => {
-    document.getElementById(sectionId)?.scrollIntoView({
-      behavior: 'smooth',
-      block: 'start',
-    })
+  // Scroll if the section is on this page, otherwise navigate (e.g. /services -> /#careers)
+  const goTo = (link) => {
+    const el = link.id && document.getElementById(link.id)
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    else window.location.href = link.href || `/#${link.id}`
   }
 
   return (
@@ -89,7 +90,7 @@ export default function Navbar() {
       <motion.nav
         className={`fixed top-0 z-50 w-full transition-all duration-300 ${
           scrolled
-            ? 'border-b border-slate-900/10 bg-white/80 backdrop-blur-xl dark:border-white/5 dark:bg-ink/80'
+            ? 'border-b border-slate-900/10 bg-paper/80 backdrop-blur-xl dark:border-white/5 dark:bg-ink/80'
             : 'bg-transparent'
         }`}
         initial={{ y: -100 }}
@@ -114,7 +115,7 @@ export default function Navbar() {
                 <DropdownMenuContent
                   align="center"
                   sideOffset={8}
-                  className="w-72 rounded-2xl border border-slate-900/10 bg-white/95 p-1 shadow-2xl shadow-slate-900/10 backdrop-blur-xl dark:border-white/10 dark:bg-ink-soft/95 dark:shadow-black/50"
+                  className="w-72 rounded-2xl border border-slate-900/10 bg-paper-raise/95 p-1 shadow-2xl shadow-slate-900/10 backdrop-blur-xl dark:border-white/10 dark:bg-ink-soft/95 dark:shadow-black/50"
                 >
                   {PRODUCTS.map((product) => (
                     <DropdownMenuItem key={product.name} asChild>
@@ -149,7 +150,7 @@ export default function Navbar() {
               {LINKS.map((link) => (
                 <button
                   key={link.name}
-                  onClick={() => scrollToSection(link.id)}
+                  onClick={() => goTo(link)}
                   className="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-900/5 hover:text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/10 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-white dark:focus:ring-white/10"
                 >
                   {link.name}
@@ -200,7 +201,7 @@ export default function Navbar() {
               exit={{ x: '100%' }}
               transition={{ duration: 0.4, ease: [0.21, 0.47, 0.32, 0.98] }}
             >
-              <div className="flex h-full flex-col border-l border-slate-900/10 bg-white/95 backdrop-blur-xl dark:border-white/10 dark:bg-ink-soft/95">
+              <div className="flex h-full flex-col border-l border-slate-900/10 bg-paper-raise/95 backdrop-blur-xl dark:border-white/10 dark:bg-ink-soft/95">
                 <div className="flex h-14 items-center border-b border-slate-900/10 px-6 dark:border-white/10">
                   <span className="text-sm font-semibold text-slate-900 dark:text-white">Menu</span>
                 </div>
@@ -236,7 +237,7 @@ export default function Navbar() {
                           key={link.name}
                           onClick={() => {
                             setIsMobileMenuOpen(false)
-                            scrollToSection(link.id)
+                            goTo(link)
                           }}
                           className="flex w-full items-center rounded-xl p-4 text-left font-medium text-slate-900 transition hover:bg-slate-900/5 dark:text-white dark:hover:bg-white/5"
                         >

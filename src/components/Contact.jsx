@@ -41,8 +41,9 @@ export default function Contact() {
           <p className="mt-8 text-sm text-slate-500 dark:text-slate-400">
             Looking for a product demo? Go straight to{' '}
             <a href="https://vivid.ninana.in" target="_blank" rel="noopener noreferrer" className="font-medium text-cyan-600 hover:underline dark:text-cyan-400">Vivid</a>,{' '}
-            <a href="https://pragati.ninana.in/" target="_blank" rel="noopener noreferrer" className="font-medium text-orange-600 hover:underline dark:text-orange-400">Pragati</a>, or{' '}
-            <a href="https://wasp.ninana.in/" target="_blank" rel="noopener noreferrer" className="font-medium text-amber-600 hover:underline dark:text-amber-400">Wasp</a>.
+            <a href="https://pragati.ninana.in/" target="_blank" rel="noopener noreferrer" className="font-medium text-orange-600 hover:underline dark:text-orange-400">Pragati</a>,{' '}
+            <a href="https://wasp.ninana.in/" target="_blank" rel="noopener noreferrer" className="font-medium text-amber-600 hover:underline dark:text-amber-400">Wasp</a>, or{' '}
+            <a href="https://optimus.ninana.in" target="_blank" rel="noopener noreferrer" className="font-medium text-teal-600 hover:underline dark:text-teal-400">Optimus</a>.
           </p>
         </motion.div>
       </div>

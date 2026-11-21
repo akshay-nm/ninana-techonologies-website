@@ -11,7 +11,7 @@ const fadeUp = {
 
 const STATS = [
   { value: '2019', label: 'Founded' },
-  { value: '3', label: 'Products in production' },
+  { value: '4', label: 'Products in production' },
   { value: 'Gandhinagar', label: 'Gujarat, India' },
   { value: 'In-house', label: 'Design, engineering & 3D' },
 ]
@@ -45,7 +45,7 @@ export default function About() {
             className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-slate-900/10 bg-slate-900/10 dark:border-white/5 dark:bg-white/5"
           >
             {STATS.map((stat) => (
-              <div key={stat.label} className="bg-white p-8 dark:bg-ink-soft">
+              <div key={stat.label} className="bg-paper-raise p-8 dark:bg-ink-soft">
                 <div className="mb-2 text-2xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
                   {stat.value}
                 </div>

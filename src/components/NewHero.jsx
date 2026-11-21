@@ -23,8 +23,8 @@ export default function NewHero() {
       <HeroScene className="absolute inset-0 opacity-50 sm:opacity-100" />
 
       {/* Scrim so text stays readable over the scene */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-slate-50 via-slate-50/70 to-transparent dark:from-ink dark:via-ink/70 sm:via-slate-50/40 dark:sm:via-ink/40" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-slate-50 to-transparent dark:from-ink" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-paper via-paper/70 to-transparent dark:from-ink dark:via-ink/70 sm:via-paper/40 dark:sm:via-ink/40" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-paper to-transparent dark:from-ink" />
 
       <div className="container relative z-10 mx-auto px-4 pt-14">
         <div className="max-w-2xl">

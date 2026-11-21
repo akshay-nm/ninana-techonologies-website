@@ -26,7 +26,7 @@ const PALETTES = {
     point: { intensity: 0.8, color: '#22d3ee' },
   },
   light: {
-    fog: '#f8fafc',
+    fog: '#f7f5f0',
     box: '#cbd5e1',
     boxRoughness: 0.95,
     winDim: '#bfdbfe',
