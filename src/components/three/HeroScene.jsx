@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { useFrame, useThree } from '@react-three/fiber'
 import { useTheme } from 'next-themes'
@@ -8,6 +8,9 @@ import SceneCanvas, { usePrefersReducedMotion } from './SceneCanvas'
 
 const GAP = 1.0
 const ASSEMBLE_DURATION = 1.4
+const MODE_CYCLE_MS = 12000
+const MATERIAL_EVENT_MS = 3500
+const MANPOWER_EVENT_MS = 6500
 
 const PALETTES = {
   dark: {
@@ -16,6 +19,14 @@ const PALETTES = {
     boxRoughness: 0.85,
     winDim: '#16324a',
     winBright: '#7dd3fc',
+    progress: '#c2571b',
+    progressBright: '#fb923c',
+    blocked: '#9f1239',
+    blockedBright: '#fb7185',
+    ghost: '#22d3ee',
+    ghostOpacity: 0.1,
+    worker: '#fbbf24',
+    stack: '#a8b6cc',
     blueprint: '#22d3ee',
     blueprintOpacity: [0.35, 0.28],
     grid: ['#2e4d7d', '#182542'],
@@ -31,6 +42,14 @@ const PALETTES = {
     boxRoughness: 0.95,
     winDim: '#bfdbfe',
     winBright: '#0ea5e9',
+    progress: '#f97316',
+    progressBright: '#fdba74',
+    blocked: '#e11d48',
+    blockedBright: '#fb7185',
+    ghost: '#0891b2',
+    ghostOpacity: 0.14,
+    worker: '#d97706',
+    stack: '#64748b',
     blueprint: '#0891b2',
     blueprintOpacity: [0.4, 0.3],
     grid: ['#94a3b8', '#dbe3ec'],
@@ -42,33 +61,133 @@ const PALETTES = {
   },
 }
 
+// Two readings of the same building: the site team's and the sales team's.
+// Labels can react to the site events (material received, manpower added).
 const ANNOTATIONS = [
-  { anchor: [-2.05, 8.3, 0], label: 'TOWER A · 09 FL' },
-  { anchor: [3.6, 5.35, 0], label: 'TOWER B · 05 FL' },
+  {
+    anchor: [-2.05, 8.3, 0],
+    mode: 'site',
+    get: () => ({ label: 'L7+ · PLANNED', tone: 'cyan' }),
+  },
+  {
+    anchor: [2.05, 5.6, 0.6],
+    mode: 'site',
+    get: () => ({ label: 'L5 · L6 · IN PROGRESS', tone: 'orange' }),
+  },
+  {
+    anchor: [-0.5, 5.7, 2.15],
+    mode: 'site',
+    get: (events) =>
+      events.material
+        ? { label: 'STEEL IN · RESUMING', tone: 'orange' }
+        : { label: 'BLOCKED · STEEL PENDING', tone: 'rose' },
+  },
+  {
+    anchor: [3.6, 4.35, 0],
+    mode: 'site',
+    get: (events) =>
+      events.manpower
+        ? { label: 'CREW 16/18 · ON TRACK', tone: 'cyan' }
+        : { label: 'CREW 12/18 · BEHIND', tone: 'amber' },
+  },
+  {
+    anchor: [1.0, 1.6, 3.3],
+    mode: 'site',
+    hidden: (events) => !events.material,
+    get: () => ({ label: 'MATERIAL RECEIVED', tone: 'cyan' }),
+  },
+  {
+    anchor: [-2.05, 8.3, 0],
+    mode: 'sales',
+    get: () => ({ label: 'TOWER A · READY', tone: 'cyan' }),
+  },
+  {
+    anchor: [2.05, 5.6, 0.6],
+    mode: 'sales',
+    get: () => ({ label: '3BHK · SAMPLE FLAT', tone: 'cyan' }),
+  },
+  {
+    anchor: [3.6, 5.35, 0],
+    mode: 'sales',
+    get: () => ({ label: 'TOWER B · UNITS OPEN', tone: 'cyan' }),
+  },
 ]
 
+const CHIP_TONES = {
+  cyan: 'border-cyan-600/30 text-cyan-700 dark:border-cyan-400/30 dark:text-cyan-300',
+  orange: 'border-orange-600/40 text-orange-700 dark:border-orange-400/40 dark:text-orange-300',
+  rose: 'border-rose-600/40 text-rose-700 dark:border-rose-400/40 dark:text-rose-300',
+  amber: 'border-amber-600/40 text-amber-700 dark:border-amber-400/40 dark:text-amber-300',
+}
+
+const LEADER_TONES = {
+  cyan: 'bg-cyan-600/40 dark:bg-cyan-400/40',
+  orange: 'bg-orange-600/50 dark:bg-orange-400/50',
+  rose: 'bg-rose-600/50 dark:bg-rose-400/50',
+  amber: 'bg-amber-600/50 dark:bg-amber-400/50',
+}
+
+const DOT_TONES = {
+  cyan: 'bg-cyan-600/80 dark:bg-cyan-400/80',
+  orange: 'bg-orange-600/90 dark:bg-orange-400/90',
+  rose: 'bg-rose-600/90 dark:bg-rose-400/90',
+  amber: 'bg-amber-600/90 dark:bg-amber-400/90',
+}
+
+// Construction status per cell. Main tower: L0-4 built, L5-6 being cast
+// (two cells on the front face blocked on steel), L7+ only planned.
+// Tower B: three floors built, one in progress, one planned.
 function buildCells() {
   const cells = []
-  // Main tower: 4x4 footprint, 9 floors, corners tapered off near the top
+  const push = (x, y, z, status) =>
+    cells.push({ pos: [x, (y + 0.5) * GAP, z], status })
+
   for (let x = 0; x < 4; x++) {
     for (let z = 0; z < 4; z++) {
       for (let y = 0; y < 9; y++) {
         const corner = (x === 0 || x === 3) && (z === 0 || z === 3)
         if (y > 6 && corner) continue
-        cells.push([(x - 1.5) * GAP, (y + 0.5) * GAP, (z - 1.5) * GAP])
+        const px = (x - 1.5) * GAP
+        const pz = (z - 1.5) * GAP
+        let status = 'done'
+        if (y >= 7) status = 'planned'
+        else if (y >= 5) status = 'progress'
+        if (y === 5 && z === 3 && (x === 1 || x === 2)) status = 'blocked'
+        push(px, y, pz, status)
       }
     }
   }
-  // Secondary tower beside it
   for (let x = 0; x < 3; x++) {
     for (let z = 0; z < 3; z++) {
       for (let y = 0; y < 5; y++) {
-        cells.push([(x + 2.6) * GAP, (y + 0.5) * GAP, (z - 1.0) * GAP])
+        let status = 'done'
+        if (y === 4) status = 'planned'
+        else if (y === 3) status = 'progress'
+        push((x + 2.6) * GAP, y, (z - 1.0) * GAP, status)
       }
     }
   }
   return cells
 }
+
+// Crew dots wander the current work floor. The last three only turn up
+// once manpower is added.
+const WORKERS = [
+  { center: [-0.8, 7.06, -0.6], range: [1.0, 0.9], speed: 0.5, phase: 0.0, extra: false },
+  { center: [0.9, 7.06, 0.7], range: [0.8, 1.1], speed: 0.42, phase: 2.1, extra: false },
+  { center: [0.1, 7.06, -1.1], range: [1.2, 0.5], speed: 0.6, phase: 4.2, extra: false },
+  { center: [3.6, 4.06, 0.1], range: [0.7, 0.7], speed: 0.5, phase: 1.3, extra: false },
+  { center: [-0.4, 7.06, 1.0], range: [1.1, 0.7], speed: 0.55, phase: 3.0, extra: true },
+  { center: [1.2, 7.06, -0.7], range: [0.7, 1.0], speed: 0.47, phase: 5.1, extra: true },
+  { center: [3.3, 4.06, -0.6], range: [0.8, 0.6], speed: 0.52, phase: 0.7, extra: true },
+]
+
+// The steel delivery: a small stack dropped at the staging area.
+const STACK = [
+  { size: [0.62, 0.5, 0.62], pos: [0.68, 0.25, 3.15] },
+  { size: [0.62, 0.5, 0.62], pos: [1.36, 0.25, 3.42] },
+  { size: [0.62, 0.5, 0.62], pos: [1.0, 0.77, 3.28] },
+]
 
 const easeOutCubic = (p) => 1 - Math.pow(1 - Math.min(Math.max(p, 0), 1), 3)
 
@@ -117,44 +236,85 @@ function AnnotationTracker({ groupRef, labelRefs }) {
   return null
 }
 
-function CityBlock({ reduced, palette, groupRef }) {
-  const darkRef = useRef()
-  const litRef = useRef()
-  const doneRef = useRef(false)
+function makeInstanceItem(cell) {
+  return {
+    target: new THREE.Vector3(...cell.pos),
+    start: new THREE.Vector3(
+      (Math.random() - 0.5) * 26,
+      cell.pos[1] + 9 + Math.random() * 12,
+      (Math.random() - 0.5) * 26
+    ),
+    delay: cell.pos[1] * 0.22 + Math.random() * 0.5,
+    axis: new THREE.Vector3(
+      Math.random() - 0.5,
+      Math.random() - 0.5,
+      Math.random() - 0.5
+    ).normalize(),
+    level: 1,
+    flickTarget: 1,
+    nextFlick: 4 + Math.random() * 8,
+  }
+}
+
+function CityBlock({ reduced, palette, groupRef, modeRef, eventsRef }) {
+  const structureRef = useRef()
+  const windowRef = useRef()
+  const progressRef = useRef()
+  const blockedRef = useRef()
+  const ghostRef = useRef()
+  const workerRef = useRef()
+  const stackRefs = useRef([])
+  const settledRef = useRef(false)
   const dragRef = useRef({ active: false, lastX: 0, velocity: 0, offset: 0 })
   const dummy = useMemo(() => new THREE.Object3D(), [])
   const tmpColor = useMemo(() => new THREE.Color(), [])
   const dimColor = useMemo(() => new THREE.Color(palette.winDim), [palette])
   const brightColor = useMemo(() => new THREE.Color(palette.winBright), [palette])
+  const progressColors = useMemo(
+    () => [new THREE.Color(palette.progress), new THREE.Color(palette.progressBright)],
+    [palette]
+  )
+  const blockedColors = useMemo(
+    () => [new THREE.Color(palette.blocked), new THREE.Color(palette.blockedBright)],
+    [palette]
+  )
   const { gl } = useThree()
 
-  const { dark, lit } = useMemo(() => {
+  // Instance groups. Structure holds every non-window cell: built cells are
+  // always solid, the rest only materialize in sales view. Status meshes
+  // (progress, blocked, ghost) exist only in site view.
+  const groups = useMemo(() => {
     const cells = buildCells()
-    const dark = []
-    const lit = []
+    const structure = []
+    const windows = []
+    const progress = []
+    const blocked = []
+    const ghost = []
     for (const cell of cells) {
-      const item = {
-        target: new THREE.Vector3(cell[0], cell[1], cell[2]),
-        start: new THREE.Vector3(
-          (Math.random() - 0.5) * 26,
-          cell[1] + 9 + Math.random() * 12,
-          (Math.random() - 0.5) * 26
-        ),
-        delay: cell[1] * 0.22 + Math.random() * 0.5,
-        axis: new THREE.Vector3(
-          Math.random() - 0.5,
-          Math.random() - 0.5,
-          Math.random() - 0.5
-        ).normalize(),
-        // window flicker state
-        level: 1,
-        flickTarget: 1,
-        nextFlick: 4 + Math.random() * 8,
+      const item = makeInstanceItem(cell)
+      const isWindow = Math.random() < 0.2
+      if (cell.status === 'done') {
+        item.siteScale = 1
+        item.salesScale = 1
+        if (isWindow) windows.push(item)
+        else structure.push(item)
+        continue
       }
-      if (Math.random() < 0.14) lit.push(item)
-      else dark.push(item)
+      item.siteScale = 0
+      item.salesScale = 1
+      if (isWindow) windows.push(item)
+      else structure.push(item)
+      const twin = makeInstanceItem(cell)
+      twin.start.copy(item.start)
+      twin.delay = item.delay
+      twin.axis.copy(item.axis)
+      twin.siteScale = 1
+      twin.salesScale = 0
+      if (cell.status === 'progress') progress.push(twin)
+      else if (cell.status === 'blocked') blocked.push(twin)
+      else ghost.push(twin)
     }
-    return { dark, lit }
+    return { structure, windows, progress, blocked, ghost }
   }, [])
 
   // Drag to orbit, with inertia and a soft spring back to the framed angle.
@@ -195,14 +355,18 @@ function CityBlock({ reduced, palette, groupRef }) {
     }
   }, [gl])
 
-  const applyInstances = (mesh, items, time) => {
+  const applyInstances = (mesh, items, time, mix) => {
     if (!mesh) return
     for (let i = 0; i < items.length; i++) {
       const item = items[i]
       const p = reduced ? 1 : easeOutCubic((time - item.delay) / ASSEMBLE_DURATION)
+      const modeScale =
+        item.siteScale === undefined
+          ? 1
+          : item.siteScale + (item.salesScale - item.siteScale) * mix
       dummy.position.lerpVectors(item.start, item.target, p)
       dummy.quaternion.setFromAxisAngle(item.axis, (1 - p) * 2.4)
-      const s = 0.001 + p * 0.92
+      const s = Math.max(0.001, (0.001 + p * 0.92) * modeScale)
       dummy.scale.setScalar(s)
       dummy.updateMatrix()
       mesh.setMatrixAt(i, dummy.matrix)
@@ -213,6 +377,13 @@ function CityBlock({ reduced, palette, groupRef }) {
   useFrame(({ clock }, delta) => {
     const t = clock.getElapsedTime()
     const drag = dragRef.current
+    const mode = modeRef.current
+    const events = eventsRef.current
+
+    // Ease the site/sales mix and the event mixes toward their targets.
+    mode.mix += (mode.target - mode.mix) * Math.min(delta * 2.2, 1)
+    events.materialMix += (events.materialTarget - events.materialMix) * Math.min(delta * 3, 1)
+    events.manpowerMix += (events.manpowerTarget - events.manpowerMix) * Math.min(delta * 3, 1)
 
     if (groupRef.current) {
       if (!drag.active) {
@@ -225,31 +396,88 @@ function CityBlock({ reduced, palette, groupRef }) {
     }
 
     const assembleDone = reduced || t > 5.5
-    if (!doneRef.current || !assembleDone) {
-      applyInstances(darkRef.current, dark, t)
-      applyInstances(litRef.current, lit, t)
-      if (assembleDone) doneRef.current = true
+    const transitioning = Math.abs(mode.mix - mode.target) > 0.001
+    if (!settledRef.current || !assembleDone || transitioning) {
+      applyInstances(structureRef.current, groups.structure, t, mode.mix)
+      applyInstances(windowRef.current, groups.windows, t, mode.mix)
+      applyInstances(progressRef.current, groups.progress, t, mode.mix)
+      applyInstances(blockedRef.current, groups.blocked, t, mode.mix)
+      applyInstances(ghostRef.current, groups.ghost, t, mode.mix)
+      if (assembleDone && !transitioning) settledRef.current = true
+      else settledRef.current = false
     }
 
-    // Windows flick on and off like a building at dusk.
-    if (litRef.current) {
-      for (let i = 0; i < lit.length; i++) {
-        const item = lit[i]
+    // Active work pulses cell by cell; blocked cells blink a slower warning
+    // until the steel arrives, then they join the work front.
+    if (progressRef.current) {
+      for (let i = 0; i < groups.progress.length; i++) {
+        const pulse = 0.5 + Math.sin(t * 2.4 + i * 0.9) * 0.5
+        tmpColor.copy(progressColors[0]).lerp(progressColors[1], pulse)
+        progressRef.current.setColorAt(i, tmpColor)
+      }
+      progressRef.current.instanceColor.needsUpdate = true
+    }
+    if (blockedRef.current) {
+      for (let i = 0; i < groups.blocked.length; i++) {
+        const blink = 0.5 + Math.sin(t * 1.3 + i * 1.7) * 0.5
+        tmpColor.copy(blockedColors[0]).lerp(blockedColors[1], blink)
+        const pulse = 0.5 + Math.sin(t * 2.4 + i * 0.9) * 0.5
+        const workColor = progressColors[0].clone().lerp(progressColors[1], pulse)
+        tmpColor.lerp(workColor, events.materialMix)
+        blockedRef.current.setColorAt(i, tmpColor)
+      }
+      blockedRef.current.instanceColor.needsUpdate = true
+    }
+
+    // Windows stay dim on the site, and flick on like dusk in sales view.
+    if (windowRef.current) {
+      const windows = groups.windows
+      for (let i = 0; i < windows.length; i++) {
+        const item = windows[i]
         if (!reduced && t > item.nextFlick) {
           item.flickTarget = item.flickTarget > 0.5 ? 0.12 : 1
           item.nextFlick = t + 2.5 + Math.random() * 9
         }
-        item.level += (item.flickTarget - item.level) * Math.min(delta * 4, 1)
+        const target = 0.15 + (item.flickTarget - 0.15) * mode.mix
+        item.level += (target - item.level) * Math.min(delta * 4, 1)
         tmpColor.copy(dimColor).lerp(brightColor, item.level)
-        litRef.current.setColorAt(i, tmpColor)
+        windowRef.current.setColorAt(i, tmpColor)
       }
-      litRef.current.instanceColor.needsUpdate = true
+      windowRef.current.instanceColor.needsUpdate = true
     }
+
+    // Crew dots wander the work floor; extras arrive with the manpower event.
+    if (workerRef.current) {
+      const siteVisible = (1 - mode.mix) * (reduced ? 1 : easeOutCubic((t - 3.2) / 1))
+      for (let i = 0; i < WORKERS.length; i++) {
+        const worker = WORKERS[i]
+        const wobble = reduced ? 0 : 1
+        const wx = worker.center[0] + Math.sin(t * worker.speed + worker.phase) * worker.range[0] * wobble
+        const wz = worker.center[2] + Math.sin(t * worker.speed * 1.4 + worker.phase * 2) * worker.range[1] * wobble
+        dummy.position.set(wx, worker.center[1], wz)
+        dummy.quaternion.identity()
+        const presence = worker.extra ? events.manpowerMix : 1
+        dummy.scale.setScalar(Math.max(0.001, 0.16 * siteVisible * presence))
+        dummy.updateMatrix()
+        workerRef.current.setMatrixAt(i, dummy.matrix)
+      }
+      workerRef.current.instanceMatrix.needsUpdate = true
+    }
+
+    // The steel stack drops onto the staging area when material is received.
+    const stackPresence = events.materialMix * (1 - mode.mix)
+    stackRefs.current.forEach((mesh, index) => {
+      if (!mesh) return
+      const drop = easeOutCubic(Math.min(stackPresence * 1.15, 1))
+      mesh.position.y = STACK[index].pos[1] + (1 - drop) * 2.5
+      const s = Math.max(0.001, drop)
+      mesh.scale.setScalar(s)
+    })
   })
 
   return (
     <group ref={groupRef} position={[-0.6, 0, 0]}>
-      <instancedMesh ref={darkRef} args={[null, null, dark.length]}>
+      <instancedMesh ref={structureRef} args={[null, null, groups.structure.length]}>
         <boxGeometry args={[1, 1, 1]} />
         <meshStandardMaterial
           color={palette.box}
@@ -257,10 +485,46 @@ function CityBlock({ reduced, palette, groupRef }) {
           metalness={0.15}
         />
       </instancedMesh>
-      <instancedMesh ref={litRef} args={[null, null, lit.length]}>
+      <instancedMesh ref={windowRef} args={[null, null, groups.windows.length]}>
         <boxGeometry args={[1, 1, 1]} />
         <meshBasicMaterial color="#ffffff" />
       </instancedMesh>
+      <instancedMesh ref={progressRef} args={[null, null, groups.progress.length]}>
+        <boxGeometry args={[1, 1, 1]} />
+        <meshBasicMaterial color="#ffffff" />
+      </instancedMesh>
+      <instancedMesh ref={blockedRef} args={[null, null, groups.blocked.length]}>
+        <boxGeometry args={[1, 1, 1]} />
+        <meshBasicMaterial color="#ffffff" />
+      </instancedMesh>
+      <instancedMesh ref={ghostRef} args={[null, null, groups.ghost.length]}>
+        <boxGeometry args={[1, 1, 1]} />
+        <meshBasicMaterial
+          color={palette.ghost}
+          transparent
+          opacity={palette.ghostOpacity}
+          depthWrite={false}
+        />
+      </instancedMesh>
+
+      {/* crew */}
+      <instancedMesh ref={workerRef} args={[null, null, WORKERS.length]}>
+        <sphereGeometry args={[1, 12, 12]} />
+        <meshBasicMaterial color={palette.worker} />
+      </instancedMesh>
+
+      {/* steel delivery at the staging area */}
+      {STACK.map((box, index) => (
+        <mesh
+          key={index}
+          ref={(el) => (stackRefs.current[index] = el)}
+          position={box.pos}
+          scale={0.001}
+        >
+          <boxGeometry args={box.size} />
+          <meshStandardMaterial color={palette.stack} roughness={0.5} metalness={0.5} />
+        </mesh>
+      ))}
 
       {/* Blueprint outlines the towers assemble into */}
       <lineSegments position={[0, 4.5 * GAP, 0]}>
@@ -296,6 +560,59 @@ export default function HeroScene({ className }) {
   const palette = useScenePalette(PALETTES)
   const groupRef = useRef()
   const labelRefs = useRef([])
+  const modeRef = useRef({ target: 0, mix: 0 })
+  const eventsRef = useRef({
+    materialTarget: 0,
+    materialMix: 0,
+    manpowerTarget: 0,
+    manpowerMix: 0,
+  })
+  const [mode, setMode] = useState('site')
+  const [userLocked, setUserLocked] = useState(false)
+  const [labelsVisible, setLabelsVisible] = useState(false)
+  const [siteEvents, setSiteEvents] = useState({ material: false, manpower: false })
+
+  modeRef.current.target = mode === 'sales' ? 1 : 0
+  eventsRef.current.materialTarget = siteEvents.material ? 1 : 0
+  eventsRef.current.manpowerTarget = siteEvents.manpower ? 1 : 0
+
+  useEffect(() => {
+    const timer = setTimeout(() => setLabelsVisible(true), reduced ? 600 : 3400)
+    return () => clearTimeout(timer)
+  }, [reduced])
+
+  // Alternate between the two readings until the visitor picks one.
+  useEffect(() => {
+    if (reduced || userLocked) return
+    const interval = setInterval(() => {
+      setMode((current) => (current === 'site' ? 'sales' : 'site'))
+    }, MODE_CYCLE_MS)
+    return () => clearInterval(interval)
+  }, [reduced, userLocked])
+
+  // Each visit to site view replays the day's events: steel arrives,
+  // then extra hands turn up and the schedule recovers.
+  useEffect(() => {
+    if (mode !== 'site') return
+    setSiteEvents({ material: false, manpower: false })
+    const materialTimer = setTimeout(
+      () => setSiteEvents((s) => ({ ...s, material: true })),
+      MATERIAL_EVENT_MS
+    )
+    const manpowerTimer = setTimeout(
+      () => setSiteEvents((s) => ({ ...s, manpower: true })),
+      MANPOWER_EVENT_MS
+    )
+    return () => {
+      clearTimeout(materialTimer)
+      clearTimeout(manpowerTimer)
+    }
+  }, [mode])
+
+  const pickMode = (next) => {
+    setUserLocked(true)
+    setMode(next)
+  }
 
   return (
     <div className={className}>
@@ -321,31 +638,72 @@ export default function HeroScene({ className }) {
           intensity={palette.point.intensity}
           color={palette.point.color}
         />
-        <CityBlock reduced={reduced} palette={palette} groupRef={groupRef} />
+        <CityBlock
+          reduced={reduced}
+          palette={palette}
+          groupRef={groupRef}
+          modeRef={modeRef}
+          eventsRef={eventsRef}
+        />
         <AnnotationTracker groupRef={groupRef} labelRefs={labelRefs} />
       </SceneCanvas>
 
       {/* Blueprint labels, projected from the 3D anchors */}
       <div className="pointer-events-none absolute inset-0 hidden overflow-hidden md:block" aria-hidden="true">
-        {ANNOTATIONS.map((annotation, index) => (
-          <div
-            key={annotation.label}
-            ref={(el) => (labelRefs.current[index] = el)}
-            className="absolute left-0 top-0"
-            style={{ willChange: 'transform' }}
-          >
+        {ANNOTATIONS.map((annotation, index) => {
+          const { label, tone } = annotation.get(siteEvents)
+          const hidden = annotation.hidden ? annotation.hidden(siteEvents) : false
+          return (
             <div
-              className="flex -translate-x-1/2 -translate-y-full animate-fade-in flex-col items-center opacity-0"
-              style={{ animationDelay: reduced ? '0.5s' : '3.4s' }}
+              key={`${annotation.mode}-${index}`}
+              ref={(el) => (labelRefs.current[index] = el)}
+              className="absolute left-0 top-0"
+              style={{ willChange: 'transform' }}
             >
-              <span className="whitespace-nowrap rounded border border-cyan-600/30 bg-white/70 px-2 py-1 font-mono text-[10px] tracking-[0.2em] text-cyan-700 backdrop-blur-sm dark:border-cyan-400/30 dark:bg-ink/70 dark:text-cyan-300">
-                {annotation.label}
-              </span>
-              <span className="h-7 w-px bg-cyan-600/40 dark:bg-cyan-400/40" />
-              <span className="h-1.5 w-1.5 rounded-full bg-cyan-600/80 dark:bg-cyan-400/80" />
+              <div
+                className={`flex -translate-x-1/2 -translate-y-full flex-col items-center transition-opacity duration-700 ${
+                  labelsVisible && annotation.mode === mode && !hidden
+                    ? 'opacity-100'
+                    : 'opacity-0'
+                }`}
+              >
+                <span
+                  className={`whitespace-nowrap rounded border bg-white/70 px-2 py-1 font-mono text-[10px] tracking-[0.2em] backdrop-blur-sm dark:bg-ink/70 ${CHIP_TONES[tone]}`}
+                >
+                  {label}
+                </span>
+                <span className={`h-7 w-px ${LEADER_TONES[tone]}`} />
+                <span className={`h-1.5 w-1.5 rounded-full ${DOT_TONES[tone]}`} />
+              </div>
             </div>
-          </div>
-        ))}
+          )
+        })}
+      </div>
+
+      {/* View switch: the site team's reading vs the sales team's */}
+      <div className="absolute bottom-10 right-8 z-10 hidden items-center gap-1 rounded-full border border-slate-900/10 bg-white/70 p-1 backdrop-blur-sm dark:border-white/10 dark:bg-ink/70 md:flex">
+        <button
+          onClick={() => pickMode('site')}
+          aria-pressed={mode === 'site'}
+          className={`rounded-full px-3 py-1.5 font-mono text-[10px] tracking-[0.15em] transition ${
+            mode === 'site'
+              ? 'bg-orange-500/15 text-orange-700 dark:text-orange-300'
+              : 'text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200'
+          }`}
+        >
+          SITE VIEW
+        </button>
+        <button
+          onClick={() => pickMode('sales')}
+          aria-pressed={mode === 'sales'}
+          className={`rounded-full px-3 py-1.5 font-mono text-[10px] tracking-[0.15em] transition ${
+            mode === 'sales'
+              ? 'bg-cyan-500/15 text-cyan-700 dark:text-cyan-300'
+              : 'text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200'
+          }`}
+        >
+          SALES VIEW
+        </button>
       </div>
     </div>
   )
