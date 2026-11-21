@@ -1,5 +1,5 @@
 import { useId, useRef, useState } from 'react'
-import Image from 'next/future/image'
+import Image from 'next/image'
 import clsx from 'clsx'
 import { motion, useInView, useMotionValue } from 'framer-motion'
 

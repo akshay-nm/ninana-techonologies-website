@@ -82,7 +82,7 @@ export default function Navbar() {
   const goTo = (link) => {
     const el = link.id && document.getElementById(link.id)
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    else window.location.href = link.href || `/#${link.id}`
+    else window.location.assign(link.href || `/#${link.id}`)
   }
 
   return (
