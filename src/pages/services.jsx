@@ -18,10 +18,12 @@ const SERVICES = [
   {
     name: 'Estimation',
     body: 'Item-wise estimates built from the tender documents, checked line by line. You bid knowing your numbers.',
+    price: 'Price depends on the tender',
   },
   {
     name: 'CPM charts',
     body: 'Critical-path schedules ready to submit, built on real activity durations and dependencies, not filled in to look complete.',
+    price: '₹4,500 per chart',
   },
   {
     name: 'Site tracking',
@@ -42,9 +44,9 @@ const SERVICES = [
 ]
 
 const STEPS = [
-  'Send the tender documents by email or WhatsApp.',
-  'We confirm the scope and the turnaround.',
-  "You get the estimate and CPM chart, and we revise them until they're right.",
+  "Send the tender documents by email or WhatsApp. You don't need to sort them.",
+  'We confirm the scope, the price and the turnaround.',
+  "You get the estimate or CPM chart you ordered, and we revise it until it's right.",
 ]
 
 const eyebrow = 'mb-4 font-mono text-xs uppercase tracking-[0.25em] text-slate-500 dark:text-slate-400'
@@ -107,6 +109,9 @@ export default function Services() {
                 >
                   <h3 className="mb-3 text-xl font-semibold text-slate-900 dark:text-white">{s.name}</h3>
                   <p className="text-base leading-relaxed text-slate-600 dark:text-slate-400">{s.body}</p>
+                  {s.price && (
+                    <p className="mt-5 font-mono text-sm text-cyan-700 dark:text-cyan-400">{s.price}</p>
+                  )}
                 </motion.div>
               ))}
             </div>
@@ -115,29 +120,17 @@ export default function Services() {
 
         <section className={section}>
           <div className="container mx-auto px-4">
-            <div className="grid grid-cols-1 gap-14 lg:grid-cols-2 lg:gap-20">
-              <motion.div {...fadeUp}>
-                <p className={eyebrow}>Why us</p>
-                <h2 className={h2}>Correct, or it&apos;s wrong.</h2>
-                <p className="max-w-lg text-base leading-relaxed text-slate-600 dark:text-slate-400 sm:text-lg">
-                  Before Ninana, we built accounting and billing systems, where a
-                  number that&apos;s slightly wrong is simply wrong. Our estimates
-                  and schedules get the same treatment: clear constraints, sound
-                  models, no loose ends.
-                </p>
-              </motion.div>
-              <motion.div {...fadeUp}>
-                <p className={eyebrow}>How it works</p>
-                <ol className="space-y-6">
-                  {STEPS.map((step, i) => (
-                    <li key={step} className="flex gap-5">
-                      <span className="font-mono text-sm text-cyan-600 dark:text-cyan-400">0{i + 1}</span>
-                      <span className="text-base leading-relaxed text-slate-700 dark:text-slate-300 sm:text-lg">{step}</span>
-                    </li>
-                  ))}
-                </ol>
-              </motion.div>
-            </div>
+            <motion.div className="max-w-2xl" {...fadeUp}>
+              <p className={eyebrow}>How it works</p>
+              <ol className="space-y-6">
+                {STEPS.map((step, i) => (
+                  <li key={step} className="flex gap-5">
+                    <span className="font-mono text-sm text-cyan-600 dark:text-cyan-400">0{i + 1}</span>
+                    <span className="text-base leading-relaxed text-slate-700 dark:text-slate-300 sm:text-lg">{step}</span>
+                  </li>
+                ))}
+              </ol>
+            </motion.div>
           </div>
         </section>
 
