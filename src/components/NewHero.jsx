@@ -33,7 +33,7 @@ export default function NewHero() {
             {...enter(0.1)}
           >
             <span className="inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-cyan-500 dark:bg-cyan-400" />
-            Ninana Technologies · Gandhinagar, India
+            Ninana Technologies · India
           </motion.p>
 
           <motion.h1
@@ -70,8 +70,8 @@ export default function NewHero() {
             className="mb-10 max-w-xl text-lg leading-relaxed text-slate-600 dark:text-slate-400 sm:text-xl"
             {...enter(0.4)}
           >
-            Ninana is a small product studio in Gandhinagar. We build
-            software for construction, real estate, and legal practice.
+            Ninana is a product studio. We build software for
+            construction, real estate, legal practice, and exam prep.
           </motion.p>
 
           <motion.div className="flex flex-wrap items-center gap-4" {...enter(0.55)}>

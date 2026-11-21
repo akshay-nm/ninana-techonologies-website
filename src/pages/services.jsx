@@ -68,10 +68,21 @@ export default function Services() {
   return (
     <>
       <Head>
-        <title>Services · Ninana Technologies</title>
-        <meta
-          name="description"
-          content="Estimation, CPM charts, site tracking and 3D site context for MES contractors. Ninana Technologies, Gandhinagar."
+        <title>MES Estimation and CPM Charts for Contractors Across India · Ninana</title>
+        <meta name="description" content="Tender estimates and CPM charts for MES contractors anywhere in India. CPM charts at ₹4,500, estimates priced per tender. Send your tender by email or WhatsApp." />
+        <link rel="canonical" href="https://ninana.in/services" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Ninana Technologies" />
+        <meta property="og:title" content="MES Estimation and CPM Charts for Contractors Across India · Ninana" />
+        <meta property="og:description" content="Tender estimates and CPM charts for MES contractors anywhere in India. CPM charts at ₹4,500, estimates priced per tender. Send your tender by email or WhatsApp." />
+        <meta property="og:url" content="https://ninana.in/services" />
+        <meta property="og:image" content="https://ninana.in/og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Ninana Technologies", "url": "https://ninana.in/services", "provider": {"@id": "https://ninana.in/#org"}, "areaServed": {"@type": "Country", "name": "India"}, "telephone": "+91-8447981258", "email": "contact@ninana.in", "image": "https://ninana.in/og.png", "address": {"@type": "PostalAddress", "streetAddress": "Plot No. 660/1, Sector No 30", "addressLocality": "Gandhinagar", "postalCode": "382030", "addressRegion": "Gujarat", "addressCountry": "IN"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tender estimation for MES contractors"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "CPM chart preparation"}, "price": "4500", "priceCurrency": "INR"}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Site tracking"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Site context and 3D visualization"}}]}}) }}
         />
       </Head>
       <Navbar />
@@ -87,7 +98,7 @@ export default function Services() {
                 <span className="text-slate-500 dark:text-slate-400">Schedules that reflect reality.</span>
               </h1>
               <p className="mb-10 max-w-xl text-lg leading-relaxed text-slate-600 dark:text-slate-400 sm:text-xl">
-                Estimation, CPM charts and site tracking for MES contractors, from Gandhinagar.
+                Estimation, CPM charts and site tracking for MES contractors anywhere in India.
               </p>
               <Ctas />
             </motion.div>

@@ -12,7 +12,7 @@ const fadeUp = {
 const STATS = [
   { value: '2019', label: 'Founded' },
   { value: '4', label: 'Products in production' },
-  { value: 'Gandhinagar', label: 'Gujarat, India' },
+  { value: 'Pan-India', label: 'Where we work' },
   { value: 'In-house', label: 'Design, engineering & 3D' },
 ]
 

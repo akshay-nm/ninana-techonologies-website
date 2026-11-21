@@ -22,8 +22,7 @@ export default function Careers() {
           </h2>
           <p className="mb-10 text-base leading-relaxed text-slate-600 dark:text-slate-400 sm:text-lg">
             Engineers and designers. It&apos;s a small team, so you&apos;ll
-            work across the whole product and ship to real users early. Based
-            in Gandhinagar.
+            work across the whole product and ship to real users early.
           </p>
           <a
             href="mailto:contact@ninana.in?subject=Careers"

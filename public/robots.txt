@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /estimating-review
+
+Sitemap: https://ninana.in/sitemap.xml
