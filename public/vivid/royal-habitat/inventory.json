@@ -1,0 +1,5192 @@
+{
+ "updated": "2026-12-07T10:00:00+05:30",
+ "currency": "INR",
+ "plots": [
+  {
+   "plot": "CO-1",
+   "status": "available",
+   "rate_per_yd2": 47250,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "CO-2",
+   "status": "available",
+   "rate_per_yd2": 47250,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-86",
+   "status": "hold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "F-87",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "CO-3",
+   "status": "sold",
+   "rate_per_yd2": 45000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-111",
+   "status": "sold",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-112",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-113",
+   "status": "booked",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-118",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-114",
+   "status": "hold",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "F-115",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-116",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-117",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-14",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-13",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-12",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-11",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-10",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-9",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-8",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-7",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-6",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-5",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-4",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-3",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-2",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-1",
+   "status": "booked",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "CO-2A",
+   "status": "available",
+   "rate_per_yd2": 47250,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-97",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-98",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-96",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-95",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-99",
+   "status": "booked",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-94",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-100",
+   "status": "sold",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-102",
+   "status": "available",
+   "rate_per_yd2": 17600,
+   "price": null,
+   "premium": [
+    "corner",
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-107",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-93",
+   "status": "booked",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": "token received"
+  },
+  {
+   "plot": "F-108",
+   "status": "booked",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "token received"
+  },
+  {
+   "plot": "F-101",
+   "status": "available",
+   "rate_per_yd2": 17600,
+   "price": null,
+   "premium": [
+    "corner",
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-109",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-103",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-110",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-104",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-105",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-106",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-42",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-41",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-21",
+   "status": "hold",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "F-20",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-19",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-18",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-43",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-17",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-16",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-40",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-15",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-44",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-39",
+   "status": "hold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-45",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-38",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-22",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-46",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-37",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-47",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-36",
+   "status": "hold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-23",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-48",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-35",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-49",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-34",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-24",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-50",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-33",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-51",
+   "status": "hold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "F-32",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-25",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-52",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-31",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-53",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-30",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-26",
+   "status": "hold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "F-54",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-29",
+   "status": "hold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "F-85",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-88",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-84",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-89",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-83",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-90",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-82",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-91",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-81",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-92",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-71",
+   "status": "sold",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-70",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-69",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-68",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-67",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-66",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-65",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-72",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-64",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-73",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-63",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-74",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-62",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-75",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-61",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-76",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-60",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-77",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-59",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-78",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-58",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-79",
+   "status": "available",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-57",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-55",
+   "status": "available",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-28",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "F-27",
+   "status": "sold",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "F-80",
+   "status": "sold",
+   "rate_per_yd2": 16800,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "F-56",
+   "status": "booked",
+   "rate_per_yd2": 16000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-204",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-203",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-185",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-184",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-186",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-202",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-183",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-205",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-187",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-201",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-182",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-206",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-188",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-200",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-181",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-207",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-189",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-199",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-180",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-208",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-190",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-198",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-137",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-136",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-138",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-91",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-135",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-90",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-1",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-139",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-92",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-134",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-140",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-93",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-89",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-133",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-2",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-141",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-16",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-17",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-36",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-18",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-179",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-209",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-191",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-197",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-178",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-210",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-192",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-196",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-177",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-211",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-193",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-195",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-176",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-194",
+   "status": "hold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-175",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-238",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-212",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-174",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-240",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-237",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-213",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-241",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-173",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-236",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-214",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-147",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-242",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-172",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-235",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-215",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-148",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-171",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-243",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-234",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "A-216",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-149",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "token received"
+  },
+  {
+   "plot": "A-170",
+   "status": "hold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-244",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-233",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-217",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-150",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-169",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-245",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-232",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-218",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-151",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-168",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-246",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-231",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-219",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-152",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-167",
+   "status": "hold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-247",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-230",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-220",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-153",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-166",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-248",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-229",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-221",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-154",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "token received"
+  },
+  {
+   "plot": "A-165",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-249",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-119",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-228",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-155",
+   "status": "hold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "A-222",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-164",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-250",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-118",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-227",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-156",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-223",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-94",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-132",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-88",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-142",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-95",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-3",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-131",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-143",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-87",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-96",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-130",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-4",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-144",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-97",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-129",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-86",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-145",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-98",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-128",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-5",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-146",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-85",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-99",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-127",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-6",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-100",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-84",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-7",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-126",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-8",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-101",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-83",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-125",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-102",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-124",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-68",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-103",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-82",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-123",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-67",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-104",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-122",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-81",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-69",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-105",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-121",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-66",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-80",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-106",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-70",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-120",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-65",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-107",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-79",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-64",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-71",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-108",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-63",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-15",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-35",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-19",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-14",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-34",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-20",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-13",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-33",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "A-21",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-12",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-32",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-22",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "A-11",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-31",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-23",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-10",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-30",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-24",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-29",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-9",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-25",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-28",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-26",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-27",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-48",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-47",
+   "status": "hold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "A-49",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-37",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": "token received"
+  },
+  {
+   "plot": "A-46",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-50",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-45",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-38",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-51",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-39",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-44",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "L-66",
+   "status": "available",
+   "rate_per_yd2": 10000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "E-65",
+   "status": "available",
+   "rate_per_yd2": 12600,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "L-79",
+   "status": "available",
+   "rate_per_yd2": 10000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "L-65",
+   "status": "booked",
+   "rate_per_yd2": 10500,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "L-36",
+   "status": "booked",
+   "rate_per_yd2": 10500,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "E-64",
+   "status": "booked",
+   "rate_per_yd2": 12000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "E-15",
+   "status": "available",
+   "rate_per_yd2": 12000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "L-17",
+   "status": "booked",
+   "rate_per_yd2": 10500,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-1",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-2",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-3",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-29",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-30",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-31",
+   "status": "booked",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-6",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-5",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-4",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-28",
+   "status": "sold",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-33",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "B-32",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-7",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-8",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-9",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-10",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-55",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-27",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-34",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-14",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-54",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-13",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-12",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-11",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-26",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-53",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-35",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-25",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-52",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-36",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-15",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-24",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-51",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-16",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-37",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-17",
+   "status": "sold",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-23",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-50",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-38",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-22",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-49",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-18",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-39",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-21",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-48",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-19",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "B-40",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-251",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-163",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-117",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-226",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-157",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-224",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-162",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-116",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-158",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-225",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-161",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-115",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-159",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-58",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-114",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-160",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-59",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "A-113",
+   "status": "sold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-100",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-57",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "B-101",
+   "status": "sold",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-60",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-56",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-146",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-99",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-61",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-147",
+   "status": "sold",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-102",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-98",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "B-62",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-145",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-103",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-97",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-148",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-63",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-144",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-104",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-149",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-96",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-64",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-143",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-105",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-150",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-95",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-65",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-142",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-106",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-151",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-94",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-66",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-141",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-107",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "B-152",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-93",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-67",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "B-140",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-108",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-153",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-92",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-68",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-139",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-109",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-154",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-91",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-69",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-77/A-78",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-109",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-72",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-62",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-110",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-111",
+   "status": "booked",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-73",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "A-61",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-76",
+   "status": "hold",
+   "rate_per_yd2": 24200,
+   "price": null,
+   "premium": [
+    "corner",
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-112",
+   "status": "sold",
+   "rate_per_yd2": 24200,
+   "price": null,
+   "premium": [
+    "corner",
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-60",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-74",
+   "status": "hold",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-59",
+   "status": "hold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "A-75",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-58",
+   "status": "sold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-57",
+   "status": "sold",
+   "rate_per_yd2": 24200,
+   "price": null,
+   "premium": [
+    "corner",
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-56",
+   "status": "booked",
+   "rate_per_yd2": 24200,
+   "price": null,
+   "premium": [
+    "corner",
+    "park"
+   ],
+   "note": "token received"
+  },
+  {
+   "plot": "A-55",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-54",
+   "status": "hold",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "A-53",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-40",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-52",
+   "status": "available",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-43",
+   "status": "booked",
+   "rate_per_yd2": 23100,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "A-41",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "A-42",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "E-81",
+   "status": "available",
+   "rate_per_yd2": 12600,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "L-51",
+   "status": "hold",
+   "rate_per_yd2": 10000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "L-50",
+   "status": "available",
+   "rate_per_yd2": 10000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "E-40",
+   "status": "available",
+   "rate_per_yd2": 12000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "E-39",
+   "status": "available",
+   "rate_per_yd2": 12000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "E-35",
+   "status": "available",
+   "rate_per_yd2": 12600,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "C-35",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-34",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-36",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-33",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-19",
+   "status": "hold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "C-37",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-32",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-20",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-38",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-31",
+   "status": "booked",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-21",
+   "status": "hold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "C-39",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-30",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-22",
+   "status": "sold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-40",
+   "status": "booked",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-23",
+   "status": "sold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-29",
+   "status": "sold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-41",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-28",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-24",
+   "status": "sold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-42",
+   "status": "available",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "C-27",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-25",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-26",
+   "status": "available",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "E-15 (2)",
+   "status": "hold",
+   "rate_per_yd2": 12600,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "C-62",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-43",
+   "status": "available",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "C-61",
+   "status": "sold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-44",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-60",
+   "status": "hold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-45",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-59",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-46",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-58",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-47",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-57",
+   "status": "booked",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "C-48",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-56",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-49",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-55",
+   "status": "hold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "C-18",
+   "status": "sold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-17",
+   "status": "booked",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-6",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-16",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-5",
+   "status": "booked",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "token received"
+  },
+  {
+   "plot": "C-15",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-7",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-4",
+   "status": "sold",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "C-14",
+   "status": "booked",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-8",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-13",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-3",
+   "status": "available",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "C-12",
+   "status": "sold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-9",
+   "status": "sold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-2",
+   "status": "available",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "C-11",
+   "status": "booked",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": "token received"
+  },
+  {
+   "plot": "C-10",
+   "status": "sold",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "C-1",
+   "status": "available",
+   "rate_per_yd2": 18900,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-20",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-47",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-41",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-70",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-46",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-45",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-72",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-44",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-73",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-43",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-74",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-42",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-75",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-76",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-77",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-79",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-138",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-110",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-155",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-90",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-137",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-111",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-156",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-89",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "B-136",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-71",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-112",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-157",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-88",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-135",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-113",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-158",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-87",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-134",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-114",
+   "status": "hold",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-159",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-133",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-160",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-86",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-115",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-132",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-85",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-161",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "corner"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-116",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-84",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-131",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-117",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-162",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "token received"
+  },
+  {
+   "plot": "B-83",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-130",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-118",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-163",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-82",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-129",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-119",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-164",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-81",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-128",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-120",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-165",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-80",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-127",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-121",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-166",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-50",
+   "status": "hold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-54",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-51",
+   "status": "hold",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": "hold for site visit"
+  },
+  {
+   "plot": "E-1",
+   "status": "available",
+   "rate_per_yd2": 12000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-53",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "C-52",
+   "status": "available",
+   "rate_per_yd2": 18000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-78",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [
+    "corner",
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-126",
+   "status": "hold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": "hold till Fri"
+  },
+  {
+   "plot": "B-122",
+   "status": "booked",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-167",
+   "status": "available",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-125",
+   "status": "sold",
+   "rate_per_yd2": 20000,
+   "price": null,
+   "premium": [],
+   "note": null
+  },
+  {
+   "plot": "B-123",
+   "status": "available",
+   "rate_per_yd2": 22000,
+   "price": null,
+   "premium": [
+    "corner",
+    "park"
+   ],
+   "note": null
+  },
+  {
+   "plot": "B-124",
+   "status": "available",
+   "rate_per_yd2": 21000,
+   "price": null,
+   "premium": [
+    "park"
+   ],
+   "note": null
+  }
+ ]
+}
