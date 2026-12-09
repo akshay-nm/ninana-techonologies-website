@@ -7,13 +7,18 @@ const nextConfig = {
     scrollRestoration: true,
   },
   async rewrites() {
-    // a static page in public/, reachable without its file name
-    return [
-      { source: '/estimating-review', destination: '/estimating-review/index.html' },
-      // Vivid site viewer (built in ~/exp/bulma/web): /vivid?id=<project>, data under public/vivid/<project>/
-      // served by src/pages/api/vivid.js: the app's index.html with the head of the project in ?id=
-      { source: '/vivid', destination: '/api/vivid' },
-    ]
+    return {
+      // before static files: public/vivid/index.html would otherwise answer /vivid with the plain head
+      beforeFiles: [
+        // Vivid (built in ~/exp/bulma/web): /vivid?id=<project>, data under public/vivid/<project>/; served by
+        // src/pages/api/vivid.js: the app's index.html with the head of the project in ?id=
+        { source: '/vivid', destination: '/api/vivid' },
+      ],
+      afterFiles: [
+        // a static page in public/, reachable without its file name
+        { source: '/estimating-review', destination: '/estimating-review/index.html' },
+      ],
+    }
   },
 }
 
